@@ -1,4 +1,4 @@
-# 📦 Collection of GitHub Actions for Dropbox (`gh-actions-dropbox`)
+# 📦 Collection of Dropbox GitHub Workflows  (`dropbox-workflows`)
 
 Easily integrate Dropbox into your CI/CD pipelines with GitHub Actions for Dropbox. This tool simplifies interactions with the [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation), enabling file management within your automated workflows. By incorporating Dropbox functionalities into your pipeline, you can streamline tasks such as backups, file transfers, and data synchronization, enhancing the efficiency and reliability of your development processes.
 
@@ -9,7 +9,7 @@ Easily integrate Dropbox into your CI/CD pipelines with GitHub Actions for Dropb
 - `Download folder as .zip`
 - `Move file/folder`
 
-See [Examples Usage](https://github.com/gomes042/gh-actions-dropbox?tab=readme-ov-file#-examples-usage)
+See [Examples Usage](https://github.com/Bitte-ein-Git/dropbox-workflows?tab=readme-ov-file#-examples-usage)
 
 # ⚙️ Configuration
 
@@ -50,7 +50,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Dropbox Upload 📦
-        uses: gomes042/gh-actions-dropbox/files/upload@2
+        uses: Bitte-ein-Git/dropbox-workflows/files/upload@main
         with:
           DROPBOX_APP_KEY: ${{ secrets.DROPBOX_APP_KEY }}
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
@@ -82,7 +82,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Dropbox Download file 📦
-        uses: gomes042/gh-actions-dropbox/files/download@2
+        uses: Bitte-ein-Git/dropbox-workflows/files/download@main
         with:
           DROPBOX_APP_KEY: ${{ secrets.DROPBOX_APP_KEY }}
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
@@ -114,7 +114,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Dropbox Download (.zip) 📦
-        uses: gomes042/gh-actions-dropbox/files/download_zip@2
+        uses: Bitte-ein-Git/dropbox-workflows/files/download_zip@main
         with:
           DROPBOX_APP_KEY: ${{ secrets.DROPBOX_APP_KEY }}
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
@@ -146,7 +146,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Dropbox Move 📦
-        uses: gomes042/gh-actions-dropbox/files/move@2
+        uses: Bitte-ein-Git/dropbox-workflows/files/move@main
         with:
           DROPBOX_APP_KEY: ${{ secrets.DROPBOX_APP_KEY }}
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
@@ -167,10 +167,10 @@ jobs:
 
 # 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a [Pull Request](https://github.com/gomes042/gh-actions-dropbox/pulls) or [open an issue](https://github.com/gomes042/gh-actions-dropbox/issues).
+Contributions are welcome! Please feel free to submit a [Pull Request](https://github.com/Bitte-ein-Git/dropbox-workflows/pulls) or [open an issue](https://github.com/Bitte-ein-Git/dropbox-workflows/issues).
 
-<a href = "https://github.com/gomes042/gh-actions-dropbox/graphs/contributors">
-  <img src = "https://contrib.rocks/image?repo=gomes042/gh-actions-dropbox"/>
+<a href = "https://github.com/Bitte-ein-Git/dropbox-workflows/graphs/contributors">
+  <img src = "https://contrib.rocks/image?repo=Bitte-ein-Git/dropbox-workflows"/>
 </a>
 
 # 📜 License
